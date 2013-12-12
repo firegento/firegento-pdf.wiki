@@ -40,3 +40,41 @@ Then you create your `Module/Observer.php` file with the following code:
     }
 
 That's it to add your super funky note to one of the PDFs!
+
+## How Can I Put Some Fancy Stuff Wherever I Want To Without Writing My Own Engine?
+In your module's `config.xml`, you define an observer on the event `firegento_pdf_invoice_edit_page`, `firegento_pdf_shipment_edit_page` or `firegento_pdf_creditmemo_edit_page` respectively. Example:
+
+    <firegento_pdf_invoice_edit_page>
+        <observers>
+            <namespace_module>
+                <class>namespace_module/observer</class>
+                <method>addFancyStuff</method>
+            </namespace_module>
+        </observers>
+    </firegento_pdf_invoice_edit_page>
+
+Then you create your `Module/Observer.php` file with the following code:
+
+    <?php
+    class Namespace_Module_Observer
+    {
+    
+        /**
+         * Add my super fancy stuff
+         *
+         * @param  Varien_Event_Observer $observer observer object
+         *
+         * @return $this
+         */
+        public function addFancyStuff(Varien_Event_Observer $observer)
+        {
+            $page = $observer->getPage();
+            $page->drawText('This is really super fancy!', 200, 200, 'UTF-8');
+            return $this;
+        }
+    
+    }
+
+## I Do Not Like The Standard Engines - How Can I Write My Own Engine?
+
+    TODO
