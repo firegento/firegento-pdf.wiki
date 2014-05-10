@@ -1,3 +1,10 @@
+## Logo
+### Where to upload the logo to show on the invoice?
+
+Upload your logo in the backend here:
+
+    System > Config > SALES > Sales > Invoice and Packing Slip Design > Logo for PDF Print-outs (200x50)
+
 ## How Can I Add Notes to the PDFs?
 You can define custom notes for invoices, shipments and credit memos under System - Configuration - Sales PDF - Invoice/Shipment/Credit Memo - Note. You can also add notes programmatically:
 
