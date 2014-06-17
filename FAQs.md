@@ -1,7 +1,7 @@
 ## Logo
-### Where to upload the logo to show on the invoice?
+### Where Can I Upload a Logo Which Is Shown On the Documents?
 
-Upload your logo in the backend here:
+Upload your logo in the backend:
 
     System > Config > SALES > Sales > Invoice and Packing Slip Design > Logo for PDF Print-outs (200x50)
 
@@ -165,3 +165,37 @@ extends FireGento_Pdf_Model_Engine_Abstract
     }
 }
 ```
+
+## How Can I Add A Footer Without Using GermanSetup/MageSetup
+One possibility is to put the following XML into your own module:
+```
+<config>
+    <default>
+        <general>
+            <imprint>
+                <company_first>...</company_first>
+                <company_second>...</company_second>
+                <street>...</street>
+                <zip>...</zip>
+                <city>Musterstadt</city>
+                <country>Musterland</country>
+                <telephone>...</telephone>
+                <fax>...</fax>
+                <email>...</email>
+                <web>...</web>
+                <bank_name>...</bank_name>
+                <bank_account>...</bank_account>
+                <bank_code_number>...</bank_code_number>
+                <bank_account_owner>...</bank_account_owner>
+                <swift>...</swift>
+                <iban>...</iban>
+                <tax_number>...</tax_number>
+                <vat_id>...</vat_id>
+                <register_number>...</register_number>
+                <ceo>...</ceo>
+            </imprint>
+        </general>
+    </default>
+</config>
+```
+You could also write these values into the database table `core_config_data` directly, although I would not recommend that.
