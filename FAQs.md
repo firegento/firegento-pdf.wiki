@@ -166,7 +166,7 @@ extends FireGento_Pdf_Model_Engine_Abstract
 }
 ```
 
-## How Can I Add A Footer Without Using GermanSetup/MageSetup
+## How Can I Add A Footer Without Using GermanSetup/MageSetup?
 One possibility is to put the following XML into your own module:
 ```
 <config>
@@ -199,3 +199,44 @@ One possibility is to put the following XML into your own module:
 </config>
 ```
 You could also write these values into the database table `core_config_data` directly, although I would not recommend that.
+
+## How Can I Change or Remove Elements from the Imprint?
+In your module's `config.xml`, you can define an observer on the event `firegento_pdf_imprint_load_after`. Example:
+
+```xml
+    <firegento_pdf_imprint_load_after>
+        <observers>
+            <namespace_module>
+                <class>namespace_module/observer</class>
+                <method>firegentoPdfImprintLoadAfter</method>
+            </namespace_module>
+        </observers>
+    </firegento_pdf_imprint_load_after>
+```
+
+Then you create your `Module/Observer.php` file with the following code:
+
+```php
+<?php
+class Namespace_Module_Observer
+{
+
+    /**
+     * Change the imprint somehow
+     *
+     * @param  Varien_Event_Observer $observer observer object
+     *
+     * @return $this
+     */
+    public function firegentoPdfImprintLoadAfter(Varien_Event_Observer $observer)
+    {
+        $transportObject = $observer->getEvent()->getTransportObject();
+        $imprint = $transportObject->getImprint();
+        // do some fancy stuff with the imprint array
+        unset($imprint['tax_number']);
+        $transportObject->setImprint($imprint);
+        return $this;
+    }
+
+}
+```
