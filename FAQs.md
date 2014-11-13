@@ -90,45 +90,45 @@ class Namespace_Module_Observer
 
 ## I Do Not Like The Standard Engines - How Can I Write My Own Engine?
 
-Create a module and put this into the global namespace:
+Create a module and put this into your `config.xml`:
 
 ```xml
     <global>
         <models>
-            <mymodule>
-                <class>MyNamespace_MyModule_Model</class>
-            </mymodule>
-        </model>
+            <namespace_module>
+                <class>Namespace_Module_Model</class>
+            </namespace_module>
+        </models>
         <pdf>
             <firegento_invoice_engines>
-                <mymodule_default>
-                    <class>mymodule/firegento_pdf_engine_invoice_default</class>
+                <namespace_module_default>
+                    <class>namespace_module/firegento_pdf_engine_invoice_default</class>
                     <label>Standard MyModule</label>
-                </mymodule_default>
+                </namespace_module_default>
             </firegento_invoice_engines>
             <firegento_shipment_engines>
-                <mymodule_default>
-                    <class>mymodule/firegento_pdf_engine_shipment_default</class>
+                <namespace_module_default>
+                    <class>namespace_module/firegento_pdf_engine_shipment_default</class>
                     <label>Standard MyModule</label>
-                </mymodule_default>
+                </namespace_module_default>
             </firegento_shipment_engines>
             <firegento_creditmemo_engines>
-                <mymodule_default>
-                    <class>mymodule/firegento_pdf_engine_creditmemo_default</class>
+                <namespace_module_default>
+                    <class>namespace_module/firegento_pdf_engine_creditmemo_default</class>
                     <label>Standard MyModule</label>
-                </mymodule_default>
+                </namespace_module_default>
             </firegento_creditmemo_engines>
         </pdf>
     </global>
 ```
 
-Create the three `Default` classes in their respective folder below `MyNamespace/MyModule/Model/Firegento/Pdf/Engine/` and copy the contents of the FireGento_Pdf classes (please note: I haven't found any other way to do this). Then create the abstract class in `MyNamespace/MyModule/Model/Firegento/Pdf/Engine/Abstract.php` and overwrite whatever function you need from the base class. For instance, if you want to strip out the logo, sender address bar and footer because the client uses some custom paper where these information is already printed you may use this class:
+Create the three `Default` classes in their respective folders, e.g. create the file `Namespace/Module/Model/Firegento/Pdf/Engine/Invoice/Default.php`. Instead of starting from scratch, you probably want to extend the FireGento engine and overwrite whatever function you need. For instance, if you want to strip out the logo, sender address bar and footer because the client uses some custom paper where this information is already printed, you may use this class:
 
 ```php
 <?php
 
-abstract class MyNamespace_MyModule_Model_Firegento_Pdf_Engine_Abstract
-extends FireGento_Pdf_Model_Engine_Abstract
+class Namespace_Module_Model_Firegento_Pdf_Engine_Invoice_Default
+extends FireGento_Pdf_Model_Engine_Invoice_Default
 {
     /**
      * Insert sender address bar.
