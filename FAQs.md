@@ -1,5 +1,12 @@
-## Logo
-### Where Can I Upload a Logo Which Is Shown On the Documents?
+- [Where Can I Upload a Logo Which Is Shown On the Documents?](#where-can-i-upload-a-logo-which-is-shown-on-the-documents)
+- [How Can I Add Notes to the PDFs?](#how-can-i-add-notes-to-the-pdfs)
+- [How Can I Add Notes to the PDFs Programmatically?](#how-can-i-add-notes-to-the-pdfs-programmatically)
+- [How Can I Put Some Fancy Stuff Wherever I Want To Without Writing My Own Engine?](#how-can-i-put-some-fancy-stuff-wherever-i-want-to-without-writing-my-own-engine)
+- [I Do Not Like The Standard Engines - How Can I Write My Own Engine?](#i-do-not-like-the-standard-engines---how-can-i-write-my-own-engine)
+- [How Can I Add A Footer Without Using GermanSetup/MageSetup?](#how-can-i-add-a-footer-without-using-germansetupmagesetup)
+- [How Can I Change or Remove Elements from the Imprint?](#how-can-i-change-or-remove-elements-from-the-imprint)
+
+## Where Can I Upload a Logo Which Is Shown On the Documents?
 
 Upload your logo in the backend:
 
@@ -8,7 +15,7 @@ Upload your logo in the backend:
 ## How Can I Add Notes to the PDFs?
 You can define custom notes for invoices, shipments and credit memos under System - Configuration - Sales PDF - Invoice/Shipment/Credit Memo - Note. You can also add notes programmatically:
 
-### How Can I Add Notes to the PDFs Programmatically?
+## How Can I Add Notes to the PDFs Programmatically?
 In your module's `config.xml`, you define an observer on the event `firegento_pdf_invoice_insert_note`, `firegento_pdf_shipment_insert_note` or `firegento_pdf_creditmemo_insert_note` respectively. Example:
 
 ```xml
