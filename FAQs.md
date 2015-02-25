@@ -9,7 +9,10 @@
 
 ## What Exactly Can I Configure?
 Here is a screenshot of the configuration options:
+
 ![FireGento Pdf Configuration](https://raw.githubusercontent.com/firegento/firegento-pdf/development/configuration.png)
+
+Additionally, it is possible to show or hide the customer IP address (configurable under System - Configuration - Sales - General).
 
 ## Where Can I Upload a Logo Which Is Shown On the Documents?
 Upload your logo in the backend:
