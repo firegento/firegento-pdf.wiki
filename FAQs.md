@@ -1,3 +1,4 @@
+- [What Exactly Can I Configure?](#what-exactly-can-i-configure)
 - [Where Can I Upload a Logo Which Is Shown On the Documents?](#where-can-i-upload-a-logo-which-is-shown-on-the-documents)
 - [How Can I Add Notes to the PDFs?](#how-can-i-add-notes-to-the-pdfs)
 - [How Can I Add Notes to the PDFs Programmatically?](#how-can-i-add-notes-to-the-pdfs-programmatically)
@@ -6,8 +7,11 @@
 - [How Can I Add A Footer Without Using GermanSetup/MageSetup?](#how-can-i-add-a-footer-without-using-germansetupmagesetup)
 - [How Can I Change or Remove Elements from the Imprint?](#how-can-i-change-or-remove-elements-from-the-imprint)
 
-## Where Can I Upload a Logo Which Is Shown On the Documents?
+## What Exactly Can I Configure?
+Here is a screenshot of the configuration options:
+![FireGento Pdf Configuration](https://raw.githubusercontent.com/firegento/firegento-pdf/development/configuration.png)
 
+## Where Can I Upload a Logo Which Is Shown On the Documents?
 Upload your logo in the backend:
 
     System > Config > SALES > Sales > Invoice and Packing Slip Design > Logo for PDF Print-outs (200x50)
