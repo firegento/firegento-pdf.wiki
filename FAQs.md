@@ -187,6 +187,7 @@ One possibility is to put the following XML into your own module:
     <default>
         <general>
             <imprint>
+                <shop_name>...</shop_name>
                 <company_first>...</company_first>
                 <company_second>...</company_second>
                 <street>...</street>
@@ -194,19 +195,31 @@ One possibility is to put the following XML into your own module:
                 <city>Musterstadt</city>
                 <country>Musterland</country>
                 <telephone>...</telephone>
+                <telephone_additional>...</telephone_additional>
                 <fax>...</fax>
                 <email>...</email>
                 <web>...</web>
-                <bank_name>...</bank_name>
-                <bank_account>...</bank_account>
-                <bank_code_number>...</bank_code_number>
-                <bank_account_owner>...</bank_account_owner>
-                <swift>...</swift>
-                <iban>...</iban>
                 <tax_number>...</tax_number>
                 <vat_id>...</vat_id>
-                <register_number>...</register_number>
+                <court>...</court>
+                <financial_office>...</financial_office>
                 <ceo>...</ceo>
+                <owner>...</owner>
+                <content_responsable_name>...</content_responsable_name>
+                <content_responsable_address>...</content_responsable_address>
+                <content_responsable_press_law>...</content_responsable_press_law>
+                <register_number>...</register_number>
+                <business_rules>...</business_rules>
+                <authority>...</authority>
+                <shareholdings>...</shareholdings>
+                <editorial_concept>...</editorial_concept>
+                <bank_account_owner>...</bank_account_owner>
+                <bank_account>...</bank_account>
+                <bank_code_number>...</bank_code_number>
+                <bank_name>...</bank_name>
+                <swift>...</swift>
+                <iban>...</iban>
+                <clearing>...</clearing>
             </imprint>
         </general>
     </default>
