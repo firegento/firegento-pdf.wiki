@@ -269,4 +269,4 @@ class Namespace_Module_Observer
 ```
 
 ## How Can I Enable Invoice Comments Only For Specific Payment Methods?
-You can find information and code about this issue in pull request #350.
+You can find information and code about this issue in pull request [#350](https://github.com/firegento/firegento-pdf/pull/350)
