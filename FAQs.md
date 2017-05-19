@@ -267,3 +267,6 @@ class Namespace_Module_Observer
 
 }
 ```
+
+## How Can I Enable Invoice Comments Only For Specific Payment Methods?
+You can find information and code about this issue in pull request #350.
