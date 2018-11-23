@@ -6,11 +6,13 @@
 - [I Do Not Like The Standard Engines - How Can I Write My Own Engine?](#i-do-not-like-the-standard-engines---how-can-i-write-my-own-engine)
 - [How Can I Add A Footer Without Using GermanSetup/MageSetup?](#how-can-i-add-a-footer-without-using-germansetupmagesetup)
 - [How Can I Change or Remove Elements from the Imprint?](#how-can-i-change-or-remove-elements-from-the-imprint)
-
+- [How to hide the customer IP](#how-to-hide-the-customer-ip)
 ## What Exactly Can I Configure?
 Here is a screenshot of the configuration options:
 
 ![FireGento Pdf Configuration](https://raw.githubusercontent.com/firegento/firegento-pdf/development/configuration.png)
+
+## How to hide the customer IP
 
 Additionally, it is possible to show or hide the customer IP address (configurable under System - Configuration - Sales - General).
 
